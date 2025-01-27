@@ -36,7 +36,7 @@ b)  Also, reported salaries are paid in many currencies. Please convert
     merging it with the original dataset. (BTW merging datasets is a
     common task). Please don't lose data, so create a new column with
     the Annual salary in USD. Use the currency exchange rates posted on
-    1/10/22.
+    1/10/25.
 
 c)  And about that currency dataset, please ensure you have 1 row per
     currency. Many converters will give a conversion rate per country
