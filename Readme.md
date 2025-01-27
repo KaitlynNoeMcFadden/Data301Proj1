@@ -6,9 +6,7 @@
 
 ## Environment that I will test on:
 
-Anaconda 4.11.0
-
-python 3.9.7
+python 3.11
 
 ## Data:
 
